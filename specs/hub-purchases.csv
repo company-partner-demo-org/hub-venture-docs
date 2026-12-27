@@ -1,0 +1,314 @@
+supplier id,supplier,supplier capability,buyer id,buyer,buyer capability,purchase,relationship
+hub,hub work,platform,A0,selvedge robotics,textiles,fold & handle · verified run,primary
+A0,selvedge robotics,textiles,A1,north loom,textiles,folding cell,primary
+A0,selvedge robotics,textiles,A2,washhouse systems,textiles,folding cell,primary
+A1,north loom,textiles,A3,briar finishing,textiles,piece finishing,primary
+A1,north loom,textiles,A4,warren uniform,textiles,piece finishing,primary
+A2,washhouse systems,textiles,A5,hollis linen service,textiles,linen processing,primary
+A2,washhouse systems,textiles,A6,mercy street laundry,textiles,linen processing,primary
+A3,briar finishing,textiles,A7,agnes,textiles,pressed household linen,primary
+A3,briar finishing,textiles,A8,esther,textiles,pressed household linen,primary
+A4,warren uniform,textiles,A9,percy,textiles,garment finishing,primary
+A4,warren uniform,textiles,A10,oscar,textiles,garment finishing,primary
+A5,hollis linen service,textiles,A11,the hollis,textiles,clean linen rotation,primary
+A5,hollis linen service,textiles,A12,evelyn,textiles,clean linen rotation,primary
+A6,mercy street laundry,textiles,A13,wilbur,textiles,bag wash & fold,primary
+A6,mercy street laundry,textiles,A14,ida,textiles,bag wash & fold,primary
+hub,hub work,platform,B0,gantry robotics,fulfillment,pick & pack · verified run,primary
+B0,gantry robotics,fulfillment,B1,sterling fulfillment,fulfillment,piece-picking cell,primary
+B0,gantry robotics,fulfillment,B2,northline,fulfillment,piece-picking cell,primary
+B1,sterling fulfillment,fulfillment,B3,mercer packing,fulfillment,each picking,primary
+B1,sterling fulfillment,fulfillment,B4,corner basket,fulfillment,each picking,primary
+B2,northline,fulfillment,B5,emmett supply,fulfillment,case picking,primary
+B2,northline,fulfillment,B6,depot house,fulfillment,case picking,primary
+B3,mercer packing,fulfillment,B7,nellie,fulfillment,parcel preparation,primary
+B3,mercer packing,fulfillment,B8,june,fulfillment,parcel preparation,primary
+B4,corner basket,fulfillment,B9,amos,fulfillment,grocery order assembly,primary
+B4,corner basket,fulfillment,B10,penny,fulfillment,grocery order assembly,primary
+B5,emmett supply,fulfillment,B11,lester,fulfillment,hardware replenishment,primary
+B5,emmett supply,fulfillment,B12,wallace,fulfillment,hardware replenishment,primary
+B6,depot house,fulfillment,B13,albert,fulfillment,bulk replenishment,primary
+B6,depot house,fulfillment,B14,dorothy,fulfillment,bulk replenishment,primary
+hub,hub work,platform,C0,galley robotics,food,prepare & portion · verified run,primary
+C0,galley robotics,food,C1,standard kitchens,food,portioning station,primary
+C0,galley robotics,food,C2,hearth line,food,portioning station,primary
+C1,standard kitchens,food,C3,caldwell provisions,food,batch preparation,primary
+C1,standard kitchens,food,C4,green apron,food,batch preparation,primary
+C2,hearth line,food,C5,miller bakehouse,food,dough & filling portions,primary
+C2,hearth line,food,C6,sunday kitchens,food,dough & filling portions,primary
+C3,caldwell provisions,food,C7,ernest,food,prepared meal components,primary
+C3,caldwell provisions,food,C8,hattie,food,prepared meal components,primary
+C4,green apron,food,C9,goodwin,food,portioned produce,primary
+C4,green apron,food,C10,viola,food,portioned produce,primary
+C5,miller bakehouse,food,C11,mabel’s,food,bread & pastry trays,primary
+C5,miller bakehouse,food,C12,nell’s,food,bread & pastry trays,primary
+C6,sunday kitchens,food,C13,ruth,food,filled dough products,primary
+C6,sunday kitchens,food,C14,benny,food,filled dough products,primary
+hub,hub work,platform,D0,rivet robotics,assembly,fasten & assemble · verified run,primary
+D0,rivet robotics,assembly,D1,standard assembly,assembly,fixture-based assembly cell,primary
+D0,rivet robotics,assembly,D2,meridian industrial,assembly,fixture-based assembly cell,primary
+D1,standard assembly,assembly,D3,abbott fixtures,assembly,subassembly work,primary
+D1,standard assembly,assembly,D4,ellis interiors,assembly,subassembly work,primary
+D2,meridian industrial,assembly,D5,bell appliance,assembly,final assembly,primary
+D2,meridian industrial,assembly,D6,union cycle,assembly,final assembly,primary
+D3,abbott fixtures,assembly,D7,arthur,assembly,assembled casework,primary
+D3,abbott fixtures,assembly,D8,irving,assembly,assembled casework,primary
+D4,ellis interiors,assembly,D9,vernon homes,assembly,fitted room packages,primary
+D4,ellis interiors,assembly,D10,elwood,assembly,fitted room packages,primary
+D5,bell appliance,assembly,D11,chester,assembly,appliance assembly,primary
+D5,bell appliance,assembly,D12,ormond,assembly,appliance assembly,primary
+D6,union cycle,assembly,D13,silas,assembly,bike assembly,primary
+D6,union cycle,assembly,D14,murray,assembly,bike assembly,primary
+hub,hub work,platform,E0,brightwork robotics,cleaning,clean surfaces · verified run,primary
+E0,brightwork robotics,cleaning,E1,porter,cleaning,surface cleaning unit,primary
+E0,brightwork robotics,cleaning,E2,broomfield,cleaning,surface cleaning unit,primary
+E1,porter,cleaning,E3,otis commercial,cleaning,room turnover,primary
+E1,porter,cleaning,E4,whitaker maintenance,cleaning,room turnover,primary
+E2,broomfield,cleaning,E5,burke detailing,cleaning,hard-surface cleaning,primary
+E2,broomfield,cleaning,E6,bennett grounds,cleaning,hard-surface cleaning,primary
+E3,otis commercial,cleaning,E7,the linden,cleaning,guest room cleaning,primary
+E3,otis commercial,cleaning,E8,maude,cleaning,guest room cleaning,primary
+E4,whitaker maintenance,cleaning,E9,edith,cleaning,residential turnover,primary
+E4,whitaker maintenance,cleaning,E10,alma,cleaning,residential turnover,primary
+E5,burke detailing,cleaning,E11,leonard,cleaning,vehicle preparation,primary
+E5,burke detailing,cleaning,E12,glenn,cleaning,vehicle preparation,primary
+E6,bennett grounds,cleaning,E13,chesterfield,cleaning,exterior washing,primary
+E6,bennett grounds,cleaning,E14,floyd,cleaning,exterior washing,primary
+hub,hub work,platform,F0,ferrule robotics,cabling,handle connectors · verified run,primary
+F0,ferrule robotics,cabling,F1,copperline,cabling,connector insertion bench,primary
+F0,ferrule robotics,cabling,F2,last span,cabling,connector insertion bench,primary
+F1,copperline,cabling,F3,reed data,cabling,rack patching,primary
+F1,copperline,cabling,F4,switchyard,cabling,rack patching,primary
+F2,last span,cabling,F5,alden networks,cabling,premises cable preparation,primary
+F2,last span,cabling,F6,lineman supply,cabling,premises cable preparation,primary
+F3,reed data,cabling,F7,cedar,cabling,managed rack connections,primary
+F3,reed data,cabling,F8,ernie,cabling,managed rack connections,primary
+F4,switchyard,cabling,F9,marion,cabling,edge hosting capacity,primary
+F4,switchyard,cabling,F10,clive,cabling,edge hosting capacity,primary
+F5,alden networks,cabling,F11,walter,cabling,installed home wiring,primary
+F5,alden networks,cabling,F12,mildred,cabling,installed home wiring,primary
+F6,lineman supply,cabling,F13,hugh,cabling,tested cable kits,primary
+F6,lineman supply,cabling,F14,otto,cabling,tested cable kits,primary
+hub,hub work,platform,G0,spindle robotics,machine tending,load & unload machines · verified run,primary
+G0,spindle robotics,machine tending,G1,foundry house,machine tending,machine-tending cell,primary
+G0,spindle robotics,machine tending,G2,mill run,machine tending,machine-tending cell,primary
+G1,foundry house,machine tending,G3,clayton prototypes,machine tending,print-farm tending,primary
+G1,foundry house,machine tending,G4,baxter plastics,machine tending,print-farm tending,primary
+G2,mill run,machine tending,G5,franklin mill,machine tending,machining capacity,primary
+G2,mill run,machine tending,G6,harding hardware,machine tending,machining capacity,primary
+G3,clayton prototypes,machine tending,G7,roscoe,machine tending,short-run printed parts,primary
+G3,clayton prototypes,machine tending,G8,welles,machine tending,short-run printed parts,primary
+G4,baxter plastics,machine tending,G9,morris,machine tending,replacement components,primary
+G4,baxter plastics,machine tending,G10,bert,machine tending,replacement components,primary
+G5,franklin mill,machine tending,G11,wilfred,machine tending,machined blanks,primary
+G5,franklin mill,machine tending,G12,edgar,machine tending,machined blanks,primary
+G6,harding hardware,machine tending,G13,clyde,machine tending,precision fittings,primary
+G6,harding hardware,machine tending,G14,elmer,machine tending,precision fittings,primary
+hub,hub work,platform,H0,sift robotics,sorting,sort mixed objects · verified run,primary
+H0,sift robotics,sorting,H1,station twelve,sorting,sorting cell,primary
+H0,sift robotics,sorting,H2,continental processing,sorting,sorting cell,primary
+H1,station twelve,sorting,H3,finch recommerce,sorting,returns grading,primary
+H1,station twelve,sorting,H4,foster salvage,sorting,returns grading,primary
+H2,continental processing,sorting,H5,langford recovery,sorting,material separation,primary
+H2,continental processing,sorting,H6,franklin press,sorting,material separation,primary
+H3,finch recommerce,sorting,H7,helen,sorting,graded household returns,primary
+H3,finch recommerce,sorting,H8,louise,sorting,graded household returns,primary
+H4,foster salvage,sorting,H9,alfred,sorting,recovered parts,primary
+H4,foster salvage,sorting,H10,della,sorting,recovered parts,primary
+H5,langford recovery,sorting,H11,norman,sorting,sorted recyclables,primary
+H5,langford recovery,sorting,H12,pearl,sorting,sorted recyclables,primary
+H6,franklin press,sorting,H13,lottie,sorting,print & mail sorting,primary
+H6,franklin press,sorting,H14,edna,sorting,print & mail sorting,primary
+hub,hub work,platform,I0,dolly robotics,freight,move heavy loads · verified run,primary
+I0,dolly robotics,freight,I1,clayton freight,freight,pallet handling unit,primary
+I0,dolly robotics,freight,I2,yard & rail,freight,pallet handling unit,primary
+I1,clayton freight,freight,I3,harlan storage,freight,dock transfers,primary
+I1,clayton freight,freight,I4,hayes transport,freight,dock transfers,primary
+I2,yard & rail,freight,I5,keene delivery,freight,warehouse moves,primary
+I2,yard & rail,freight,I6,pike materials,freight,warehouse moves,primary
+I3,harlan storage,freight,I7,otis storehouses,freight,stored pallet space,primary
+I3,harlan storage,freight,I8,winston,freight,stored pallet space,primary
+I4,hayes transport,freight,I9,walter moving,freight,regional linehaul,primary
+I4,hayes transport,freight,I10,earl,freight,regional linehaul,primary
+I5,keene delivery,freight,I11,gus,freight,bulky item dispatch,primary
+I5,keene delivery,freight,I12,stanley,freight,bulky item dispatch,primary
+I6,pike materials,freight,I13,amos yard,freight,building supply staging,primary
+I6,pike materials,freight,I14,rufus,freight,building supply staging,primary
+hub,hub work,platform,J0,gauge robotics,inspection,inspect & document · verified run,primary
+J0,gauge robotics,inspection,J1,goodmeasure,inspection,visual inspection station,primary
+J0,gauge robotics,inspection,J2,fieldstone,inspection,visual inspection station,primary
+J1,goodmeasure,inspection,J3,beacon quality,inspection,product checks,primary
+J1,goodmeasure,inspection,J4,crown grading,inspection,product checks,primary
+J2,fieldstone,inspection,J5,mercer survey,inspection,site surveys,primary
+J2,fieldstone,inspection,J6,civic fieldwork,inspection,site surveys,primary
+J3,beacon quality,inspection,J7,vera,inspection,outgoing lot reports,primary
+J3,beacon quality,inspection,J8,lewis,inspection,outgoing lot reports,primary
+J4,crown grading,inspection,J9,aubrey,inspection,condition reports,primary
+J4,crown grading,inspection,J10,frances,inspection,condition reports,primary
+J5,mercer survey,inspection,J11,harvey,inspection,property photo reports,primary
+J5,mercer survey,inspection,J12,inez,inspection,property photo reports,primary
+J6,civic fieldwork,inspection,J13,albert roof care,inspection,maintenance observations,primary
+J6,civic fieldwork,inspection,J14,willard,inspection,maintenance observations,primary
+I4,hayes transport,freight,A1,north loom,textiles,linen roll freight,cross
+J3,beacon quality,inspection,A2,washhouse systems,textiles,clean-lot checks,cross
+D3,abbott fixtures,assembly,A3,briar finishing,textiles,cutting tables,cross
+B3,mercer packing,fulfillment,A4,warren uniform,textiles,uniform packing,cross
+I4,hayes transport,freight,A5,hollis linen service,textiles,linen route transfers,cross
+H6,franklin press,sorting,A6,mercy street laundry,textiles,address-sorted pickup labels,cross
+B3,mercer packing,fulfillment,A7,agnes,textiles,sheet parcels,cross
+H6,franklin press,sorting,A8,esther,textiles,printed care cards,cross
+J4,crown grading,inspection,A9,percy,textiles,garment condition reports,cross
+B5,emmett supply,fulfillment,A10,oscar,textiles,retail stock replenishment,cross
+C3,caldwell provisions,food,A11,the hollis,textiles,breakfast trays,cross
+D4,ellis interiors,assembly,A11,the hollis,textiles,guest room fit-outs,cross
+E3,otis commercial,cleaning,A11,the hollis,textiles,daily room turns,cross
+F5,alden networks,cabling,A11,the hollis,textiles,guest network cabling,cross
+I5,keene delivery,freight,A11,the hollis,textiles,replacement mattress delivery,cross
+J5,mercer survey,inspection,A11,the hollis,textiles,room condition surveys,cross
+G6,harding hardware,machine tending,A11,the hollis,textiles,cabinet fittings,cross
+B6,depot house,fulfillment,A11,the hollis,textiles,guest supplies,cross
+H5,langford recovery,sorting,A11,the hollis,textiles,recyclable collection,cross
+E4,whitaker maintenance,cleaning,A12,evelyn,textiles,unit turns,cross
+D5,bell appliance,assembly,A12,evelyn,textiles,kitchen appliances,cross
+F5,alden networks,cabling,A12,evelyn,textiles,unit wiring,cross
+C5,miller bakehouse,food,A12,evelyn,textiles,breakfast bread,cross
+G4,baxter plastics,machine tending,A13,wilbur,textiles,laundry machine knobs,cross
+H6,franklin press,sorting,A14,ida,textiles,bag labels,cross
+F3,reed data,cabling,B1,sterling fulfillment,fulfillment,rack connections,cross
+I1,clayton freight,freight,B2,northline,fulfillment,inbound pallet transfers,cross
+H6,franklin press,sorting,B3,mercer packing,fulfillment,parcel labels,cross
+C4,green apron,food,B4,corner basket,fulfillment,ready-to-pack produce,cross
+G6,harding hardware,machine tending,B5,emmett supply,fulfillment,fittings inventory,cross
+I3,harlan storage,freight,B6,depot house,fulfillment,reserve storage,cross
+C5,miller bakehouse,food,B7,nellie,fulfillment,boxed biscuits,cross
+H5,langford recovery,sorting,B8,june,fulfillment,empty container recovery,cross
+C5,miller bakehouse,food,B9,amos,fulfillment,daily bread,cross
+C3,caldwell provisions,food,B9,amos,fulfillment,ready meals,cross
+I4,hayes transport,freight,B9,amos,fulfillment,store deliveries,cross
+H5,langford recovery,sorting,B9,amos,fulfillment,packaging recovery,cross
+J3,beacon quality,inspection,B9,amos,fulfillment,incoming lot checks,cross
+A4,warren uniform,textiles,B9,amos,fulfillment,staff uniforms,cross
+C6,sunday kitchens,food,B10,penny,fulfillment,frozen pizza stock,cross
+I6,pike materials,freight,B11,lester,fulfillment,staged lumber,cross
+J3,beacon quality,inspection,B12,wallace,fulfillment,kit completeness checks,cross
+G5,franklin mill,machine tending,B13,albert,fulfillment,pan bodies,cross
+D3,abbott fixtures,assembly,B14,dorothy,fulfillment,shelving,cross
+E2,broomfield,cleaning,C1,standard kitchens,food,kitchen floor cleaning,cross
+J3,beacon quality,inspection,C2,hearth line,food,batch checks,cross
+I4,hayes transport,freight,C3,caldwell provisions,food,packaged dry goods freight,cross
+B2,northline,fulfillment,C4,green apron,food,produce case picking,cross
+A4,warren uniform,textiles,C5,miller bakehouse,food,baker uniforms,cross
+H6,franklin press,sorting,C6,sunday kitchens,food,batch labels,cross
+B3,mercer packing,fulfillment,C7,ernest,food,meal boxing,cross
+E2,broomfield,cleaning,C8,hattie,food,floor cleaning,cross
+H5,langford recovery,sorting,C9,goodwin,food,crate recovery,cross
+D3,abbott fixtures,assembly,C10,viola,food,service counters,cross
+A8,esther,textiles,C11,mabel’s,food,retail table linen,cross
+D3,abbott fixtures,assembly,C11,mabel’s,food,bakery displays,cross
+A5,hollis linen service,textiles,C12,nell’s,food,café towel rotation,cross
+D4,ellis interiors,assembly,C12,nell’s,food,café fit-out,cross
+J3,beacon quality,inspection,C13,ruth,food,label checks,cross
+B6,depot house,fulfillment,C14,benny,food,carton replenishment,cross
+G6,harding hardware,machine tending,D1,standard assembly,assembly,cabinet hardware,cross
+J3,beacon quality,inspection,D2,meridian industrial,assembly,outgoing checks,cross
+G5,franklin mill,machine tending,D3,abbott fixtures,assembly,metal blanks,cross
+I5,keene delivery,freight,D4,ellis interiors,assembly,room package dispatch,cross
+G4,baxter plastics,machine tending,D5,bell appliance,assembly,printed knobs,cross
+G6,harding hardware,machine tending,D6,union cycle,assembly,axle fittings,cross
+I5,keene delivery,freight,D7,arthur,assembly,sofa dispatch,cross
+A3,briar finishing,textiles,D7,arthur,assembly,finished covers,cross
+F6,lineman supply,cabling,D8,irving,assembly,desk cable kits,cross
+F5,alden networks,cabling,D9,vernon homes,assembly,home wiring,cross
+J5,mercer survey,inspection,D9,vernon homes,assembly,handover report,cross
+E4,whitaker maintenance,cleaning,D9,vernon homes,assembly,final clean,cross
+I6,pike materials,freight,D9,vernon homes,assembly,lumber staging,cross
+F5,alden networks,cabling,D10,elwood,assembly,studio cabling,cross
+H2,continental processing,sorting,D11,chester,assembly,scrap sorting,cross
+G3,clayton prototypes,machine tending,D12,ormond,assembly,lamp housings,cross
+J3,beacon quality,inspection,D13,silas,assembly,visual finish checks,cross
+I5,keene delivery,freight,D14,murray,assembly,crated bike dispatch,cross
+A5,hollis linen service,textiles,E1,porter,cleaning,clean towel supply,cross
+G4,baxter plastics,machine tending,E2,broomfield,cleaning,replacement brush mounts,cross
+A4,warren uniform,textiles,E3,otis commercial,cleaning,staff workwear,cross
+B6,depot house,fulfillment,E4,whitaker maintenance,cleaning,cleaning supplies,cross
+H5,langford recovery,sorting,E5,burke detailing,cleaning,container collection,cross
+I3,harlan storage,freight,E6,bennett grounds,cleaning,seasonal storage,cross
+A5,hollis linen service,textiles,E7,the linden,cleaning,bedding rotation,cross
+C5,miller bakehouse,food,E7,the linden,cleaning,breakfast pastries,cross
+D4,ellis interiors,assembly,E8,maude,cleaning,furnished rooms,cross
+A6,mercy street laundry,textiles,E9,edith,cleaning,cloth laundering,cross
+J5,mercer survey,inspection,E10,alma,cleaning,move-out photo reports,cross
+A6,mercy street laundry,textiles,E11,leonard,cleaning,towel wash,cross
+J4,crown grading,inspection,E12,glenn,cleaning,returned car grading,cross
+B5,emmett supply,fulfillment,E13,chesterfield,cleaning,tool replenishment,cross
+J6,civic fieldwork,inspection,E14,floyd,cleaning,before and after photos,cross
+J1,goodmeasure,inspection,F1,copperline,cabling,connector checks,cross
+B5,emmett supply,fulfillment,F2,last span,cabling,fittings,cross
+G3,clayton prototypes,machine tending,F3,reed data,cabling,rack guides,cross
+I5,keene delivery,freight,F4,switchyard,cabling,server dispatch,cross
+J6,civic fieldwork,inspection,F5,alden networks,cabling,installation photos,cross
+H6,franklin press,sorting,F6,lineman supply,cabling,port labels,cross
+B3,mercer packing,fulfillment,F7,cedar,cabling,mailed drive kits,cross
+H4,foster salvage,sorting,F8,ernie,cabling,recovered chassis parts,cross
+D1,standard assembly,assembly,F9,marion,cabling,server tray assemblies,cross
+G3,clayton prototypes,machine tending,F10,clive,cabling,device stands,cross
+B3,mercer packing,fulfillment,F11,walter,cabling,router parcels,cross
+D3,abbott fixtures,assembly,F12,mildred,cabling,wiring cabinets,cross
+G4,baxter plastics,machine tending,F13,hugh,cabling,cable clips,cross
+H6,franklin press,sorting,F14,otto,cabling,setup guides,cross
+J1,goodmeasure,inspection,G1,foundry house,machine tending,surface checks,cross
+I1,clayton freight,freight,G2,mill run,machine tending,stock transfers,cross
+B3,mercer packing,fulfillment,G3,clayton prototypes,machine tending,sample packaging,cross
+H2,continental processing,sorting,G4,baxter plastics,machine tending,offcut separation,cross
+J3,beacon quality,inspection,G5,franklin mill,machine tending,finish checks,cross
+B2,northline,fulfillment,G6,harding hardware,machine tending,fastener picking,cross
+B3,mercer packing,fulfillment,G7,roscoe,machine tending,parcel packing,cross
+I5,keene delivery,freight,G8,welles,machine tending,model delivery,cross
+H4,foster salvage,sorting,G9,morris,machine tending,reclaimed housings,cross
+H6,franklin press,sorting,G10,bert,machine tending,fit guides,cross
+D1,standard assembly,assembly,G11,wilfred,machine tending,handle assembly,cross
+H6,franklin press,sorting,G12,edgar,machine tending,personalized inserts,cross
+B5,emmett supply,fulfillment,G13,clyde,machine tending,hardware assortment picking,cross
+J3,beacon quality,inspection,G14,elmer,machine tending,finish checks,cross
+J2,fieldstone,inspection,H1,station twelve,sorting,intake photos,cross
+I1,clayton freight,freight,H2,continental processing,sorting,bale transfers,cross
+A6,mercy street laundry,textiles,H3,finch recommerce,sorting,fabric washing,cross
+J4,crown grading,inspection,H4,foster salvage,sorting,part condition grading,cross
+I4,hayes transport,freight,H5,langford recovery,sorting,recovered material freight,cross
+B2,northline,fulfillment,H6,franklin press,sorting,envelope case picking,cross
+I5,keene delivery,freight,H7,helen,sorting,bulky resale delivery,cross
+A4,warren uniform,textiles,H8,louise,sorting,garment pressing,cross
+D2,meridian industrial,assembly,H9,alfred,sorting,appliance reassembly,cross
+J4,crown grading,inspection,H10,della,sorting,wear reports,cross
+G4,baxter plastics,machine tending,H11,norman,sorting,bin lids,cross
+F6,lineman supply,cabling,H12,pearl,sorting,kiosk wiring kits,cross
+B3,mercer packing,fulfillment,H13,lottie,sorting,stationery packing,cross
+F4,switchyard,cabling,H14,edna,sorting,digital mailbox hosting,cross
+J2,fieldstone,inspection,I1,clayton freight,freight,dock surveys,cross
+F5,alden networks,cabling,I2,yard & rail,freight,depot wiring,cross
+E2,broomfield,cleaning,I3,harlan storage,freight,floor care,cross
+E5,burke detailing,cleaning,I4,hayes transport,freight,truck cleaning,cross
+H5,langford recovery,sorting,I5,keene delivery,freight,packaging pickup,cross
+J3,beacon quality,inspection,I6,pike materials,freight,delivery checks,cross
+F5,alden networks,cabling,I7,otis storehouses,freight,facility wiring,cross
+H6,franklin press,sorting,I8,winston,freight,storage tags,cross
+E4,whitaker maintenance,cleaning,I9,walter moving,freight,move-out cleans,cross
+J4,crown grading,inspection,I10,earl,freight,bag condition checks,cross
+D1,standard assembly,assembly,I11,gus,freight,furniture reassembly,cross
+H4,foster salvage,sorting,I12,stanley,freight,old appliance parts recovery,cross
+B6,depot house,fulfillment,I13,amos yard,freight,bagged goods,cross
+B5,emmett supply,fulfillment,I14,rufus,freight,hardware kits,cross
+F6,lineman supply,cabling,J1,goodmeasure,inspection,camera wiring,cross
+G3,clayton prototypes,machine tending,J2,fieldstone,inspection,sensor mounts,cross
+H6,franklin press,sorting,J3,beacon quality,inspection,inspection tags,cross
+F4,switchyard,cabling,J4,crown grading,inspection,photo archive hosting,cross
+F4,switchyard,cabling,J5,mercer survey,inspection,property archive hosting,cross
+A4,warren uniform,textiles,J6,civic fieldwork,inspection,field uniforms,cross
+B3,mercer packing,fulfillment,J7,vera,inspection,retail packing,cross
+G4,baxter plastics,machine tending,J8,lewis,inspection,luggage wheels,cross
+E5,burke detailing,cleaning,J9,aubrey,inspection,vehicle detailing,cross
+B3,mercer packing,fulfillment,J10,frances,inspection,protective parcels,cross
+F4,switchyard,cabling,J11,harvey,inspection,report hosting,cross
+H6,franklin press,sorting,J12,inez,inspection,printed records,cross
+I6,pike materials,freight,J13,albert roof care,inspection,roofing supply staging,cross
+E6,bennett grounds,cleaning,J14,willard,inspection,exterior cleaning,cross
