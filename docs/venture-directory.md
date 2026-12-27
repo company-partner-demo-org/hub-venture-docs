@@ -1,7 +1,7 @@
 # Independent Application Directory
 
 Directory of 150 independent third-party web applications across 10 robotics-backed industries.
-90 applications are currently live on Cloudflare Workers; 60 are not able to deploy right now because the hosting account is at its site limit. Those run locally via `python3 server.py`.
+Last checked 27 December 2026. 90 applications are live on Cloudflare Workers; 60 are not able to deploy right now because the hosting account is at its site limit. Those run locally via `python3 server.py`.
 
 | Application | Repository | Industry | Tier | Offer | Live Hosting |
 |---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Directory of 150 independent third-party web applications across 10 robotics-bac
 | Ernest | `company-partner-demo-org/ernest` | food | consumer | Prepared suppers | [ernest.hub-ecosystem.workers.dev](https://ernest.hub-ecosystem.workers.dev) |
 | Hattie | `company-partner-demo-org/hattie` | food | consumer | Lunch counters | [hattie.hub-ecosystem.workers.dev](https://hattie.hub-ecosystem.workers.dev) |
 | Goodwin | `company-partner-demo-org/goodwin` | food | consumer | Produce boxes | [goodwin.hub-ecosystem.workers.dev](https://goodwin.hub-ecosystem.workers.dev) |
-| / viola | `company-partner-demo-org/viola` | food | consumer | Salad shops | [viola.hub-ecosystem.workers.dev](https://viola.hub-ecosystem.workers.dev) |
+| Viola | `company-partner-demo-org/viola` | food | consumer | Salad shops | [viola.hub-ecosystem.workers.dev](https://viola.hub-ecosystem.workers.dev) |
 | Mabel’s | `company-partner-demo-org/mabels` | food | consumer | Bakery | [mabels.hub-ecosystem.workers.dev](https://mabels.hub-ecosystem.workers.dev) |
 | Nell’s | `company-partner-demo-org/nells` | food | consumer | Coffee shops | [nells.hub-ecosystem.workers.dev](https://nells.hub-ecosystem.workers.dev) |
 | Ruth | `company-partner-demo-org/ruth` | food | consumer | Frozen dumplings | [ruth.hub-ecosystem.workers.dev](https://ruth.hub-ecosystem.workers.dev) |
@@ -79,7 +79,7 @@ Directory of 150 independent third-party web applications across 10 robotics-bac
 | Leonard | `company-partner-demo-org/leonard` | cleaning | consumer | Car washes | [leonard.hub-ecosystem.workers.dev](https://leonard.hub-ecosystem.workers.dev) |
 | Glenn | `company-partner-demo-org/glenn` | cleaning | consumer | Car subscriptions | [glenn.hub-ecosystem.workers.dev](https://glenn.hub-ecosystem.workers.dev) |
 | Chesterfield | `company-partner-demo-org/chesterfield` | cleaning | consumer | Patio care | [chesterfield.hub-ecosystem.workers.dev](https://chesterfield.hub-ecosystem.workers.dev) |
-| / floyd | `company-partner-demo-org/floyd` | cleaning | consumer | Driveway cleaning | [floyd.hub-ecosystem.workers.dev](https://floyd.hub-ecosystem.workers.dev) |
+| Floyd | `company-partner-demo-org/floyd` | cleaning | consumer | Driveway cleaning | [floyd.hub-ecosystem.workers.dev](https://floyd.hub-ecosystem.workers.dev) |
 | Ferrule Robotics | `company-partner-demo-org/ferrule-robotics` | cabling | equipment | Connector insertion bench | Not able to deploy |
 | Copperline | `company-partner-demo-org/copperline` | cabling | managed operations | Rack patching | [copperline.hub-ecosystem.workers.dev](https://copperline.hub-ecosystem.workers.dev) |
 | Last Span | `company-partner-demo-org/last-span` | cabling | managed operations | Premises cable preparation | Not able to deploy |
@@ -118,11 +118,11 @@ Directory of 150 independent third-party web applications across 10 robotics-bac
 | Langford Recovery | `company-partner-demo-org/langford-recovery` | sorting | trade supplier | Sorted recyclables | Not able to deploy |
 | Franklin Press | `company-partner-demo-org/franklin-press` | sorting | trade supplier | Print & mail sorting | Not able to deploy |
 | Helen | `company-partner-demo-org/helen` | sorting | consumer | Secondhand homewares | Not able to deploy |
-| / louise | `company-partner-demo-org/louise` | sorting | consumer | Resale apparel | Not able to deploy |
+| Louise | `company-partner-demo-org/louise` | sorting | consumer | Resale apparel | Not able to deploy |
 | Alfred | `company-partner-demo-org/alfred` | sorting | consumer | Refurbished appliances | Not able to deploy |
 | Della | `company-partner-demo-org/della` | sorting | consumer | Used bike parts | [della.hub-ecosystem.workers.dev](https://della.hub-ecosystem.workers.dev) |
 | Norman | `company-partner-demo-org/norman` | sorting | consumer | Household recycling | [norman.hub-ecosystem.workers.dev](https://norman.hub-ecosystem.workers.dev) |
-| / pearl | `company-partner-demo-org/pearl` | sorting | consumer | Container returns | [pearl.hub-ecosystem.workers.dev](https://pearl.hub-ecosystem.workers.dev) |
+| Pearl | `company-partner-demo-org/pearl` | sorting | consumer | Container returns | [pearl.hub-ecosystem.workers.dev](https://pearl.hub-ecosystem.workers.dev) |
 | Lottie | `company-partner-demo-org/lottie` | sorting | consumer | Personal stationery | [lottie.hub-ecosystem.workers.dev](https://lottie.hub-ecosystem.workers.dev) |
 | Edna | `company-partner-demo-org/edna` | sorting | consumer | Mail forwarding | [edna.hub-ecosystem.workers.dev](https://edna.hub-ecosystem.workers.dev) |
 | Dolly Robotics | `company-partner-demo-org/dolly-robotics` | freight | equipment | Pallet handling unit | Not able to deploy |
@@ -152,6 +152,6 @@ Directory of 150 independent third-party web applications across 10 robotics-bac
 | Aubrey | `company-partner-demo-org/aubrey` | inspection | consumer | Used car buying | Not able to deploy |
 | Frances | `company-partner-demo-org/frances` | inspection | consumer | Vintage watches | Not able to deploy |
 | Harvey | `company-partner-demo-org/harvey` | inspection | consumer | Home walkthroughs | Not able to deploy |
-| / inez | `company-partner-demo-org/inez` | inspection | consumer | Rental check-in reports | Not able to deploy |
+| Inez | `company-partner-demo-org/inez` | inspection | consumer | Rental check-in reports | Not able to deploy |
 | Albert Roof Care | `company-partner-demo-org/albert-roof-care` | inspection | consumer | Roof upkeep | Not able to deploy |
 | Willard | `company-partner-demo-org/willard` | inspection | consumer | Seasonal home care | Not able to deploy |
